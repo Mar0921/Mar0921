@@ -166,6 +166,28 @@ Ideas que han pasado de la pantalla a algo que se puede explorar, probar y mejor
 
 ---
 
+## 🐍 Mis contribuciones en movimiento
+
+<div align="center">
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Mar0921/Mar0921/output/github-snake-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Mar0921/Mar0921/output/github-snake.svg">
+    <img
+      alt="Animación de mis contribuciones"
+      src="https://raw.githubusercontent.com/Mar0921/Mar0921/output/github-snake.svg"
+      width="100%">
+  </picture>
+
+</div>
+
+---
+
+
 ## 💌 Hablemos
 
 ¿Tienes una idea, una oportunidad o simplemente quieres conversar sobre tecnología y creatividad? ¡Me encantará conectar!
