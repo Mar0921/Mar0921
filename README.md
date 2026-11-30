@@ -1,7 +1,7 @@
-<!--
-  README de perfil — Mar0921
-  Conserva assets/banner.png en el repositorio del perfil.
-  Las animaciones externas dependen de los servicios indicados en cada imagen.
+ <!--
+ README de perfil — Mar0921
+ Conserva assets/banner.png en el repositorio del perfil.
+ Las animaciones externas dependen de los servicios indicados en cada imagen.
 -->
 
 <div align="center">
@@ -157,6 +157,27 @@ Ideas que han pasado de la pantalla a algo que se puede explorar, probar y mejor
 
 ---
 
+## 🐍 Mis contribuciones en movimiento
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Mar0921/Mar0921/output/github-snake-dark.svg">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Mar0921/Mar0921/output/github-snake.svg">
+  <img
+    alt="Animación de mis contribuciones"
+    src="https://raw.githubusercontent.com/Mar0921/Mar0921/output/github-snake.svg"
+    width="100%">
+</picture>
+
+</div>
+
+---
+
 ## 🎓 Aprendizaje y certificaciones
 
 - **Anthropic:** [Claude 101](http://verify.skilljar.com/c/2iigt8s863ph) · [Introduction to Model Context Protocol](http://verify.skilljar.com/c/zqz32zo6z2bt) · [Claude Code in Action](http://verify.skilljar.com/c/4fr5esbynuwq)
@@ -165,28 +186,6 @@ Ideas que han pasado de la pantalla a algo que se puede explorar, probar y mejor
 - **Hackatones:** [She Ships](https://app.sheships.org/c/baymax/2c984c818d1b4ed09335fb300c5a1def) · United Hacks V7 · Yuno NextWave.
 
 ---
-
-## 🐍 Mis contribuciones en movimiento
-
-<div align="center">
-
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Mar0921/Mar0921/output/github-snake-dark.svg">
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Mar0921/Mar0921/output/github-snake.svg">
-    <img
-      alt="Animación de mis contribuciones"
-      src="https://raw.githubusercontent.com/Mar0921/Mar0921/output/github-snake.svg"
-      width="100%">
-  </picture>
-
-</div>
-
----
-
 
 ## 💌 Hablemos
 
